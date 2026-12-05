@@ -5,6 +5,54 @@
 const articles = [
 
 {
+  "slug": "womens-reservation-and-delimitation",
+  "title": "Women's Reservation and Delimitation: My Thoughts",
+  "category": "Politics",
+  "date": "Opinion",
+  "image": "assets/delimiationandwomenreservation.png",
+  "alt": "Editorial illustration representing women's reservation and delimitation in the Indian Parliament",
+  "excerpt": "I appreciate the initiative to provide 33% reservation for women in Parliament and State Legislative Assemblies. However, I question whether expanding the number of seats by 50% is necessary to achieve this objective.",
+  "paragraphs": [
+    "There has been considerable discussion about the proposed women's reservation and delimitation changes in India. I appreciate the initiative to provide 33% reservation for women in Parliament and State Legislative Assemblies. However, I have a few questions about the expansion of seats that comes along with this proposal.",
+    "Let's understand the key points and then look at my opinion.",
+    "1. What Is Being Proposed?",
+    "The present elected strength of the Lok Sabha is 543 seats.",
+    "Under the proposed changes:",
+    "1. The maximum permissible strength of the Lok Sabha will increase to 850 seats.",
+    "2. The number of Lok Sabha seats is proposed to increase by 50%, taking the projected total to approximately 824 seats.",
+    "3. Out of these projected 824 seats, approximately 275 seats (33%) will be reserved for women.",
+    "4. The same 50% expansion and 33% women's reservation are proposed for State Legislative Assemblies as well. This means the number of MLA seats in State Assemblies will also increase.",
+    "2. Who Will Be Responsible for Delimitation?",
+    "A Delimitation Commission will be constituted to carry out this process.",
+    "It will consist of:",
+    "1. A serving or retired Supreme Court judge as Chairperson.",
+    "2. The Chief Election Commissioner or an Election Commissioner nominated by the CEC.",
+    "3. The State Election Commissioner of the concerned state.",
+    "The Commission will primarily be responsible for:",
+    "1. Redrawing the boundaries of new electoral constituencies.",
+    "2. Determining which constituencies will be reserved for Scheduled Castes (SC), Scheduled Tribes (ST) and women.",
+    "3. My Opinion",
+    "Firstly, I genuinely appreciate the introduction of 33% reservation for women. I believe providing women with greater representation in Parliament and State Assemblies is a positive step.",
+    "However, I do not fully understand why the number of seats needs to be increased by 50% to implement this reservation.",
+    "I would have supported the reservation within the existing 543 Lok Sabha seats as well. One-third of 543 comes to approximately 181 seats. That itself would have been a significant step towards women's representation.",
+    "Under the proposed expansion, the projected Lok Sabha strength becomes 824, with approximately 275 seats reserved for women.",
+    "My concern is not about increasing women's representation. It is about whether expanding the entire Parliament by 50% is necessary to achieve that objective.",
+    "Another important concern is the financial burden. How will the government manage the additional expenditure of maintaining approximately 281 more Lok Sabha members? There will also be additional expenses for staff, offices, facilities and administration. The same question applies to the expansion of State Assemblies.",
+    "4. My Final Thoughts",
+    "I appreciate the government's initiative, but I believe it must ensure that this expansion brings meaningful results.",
+    "The government should make sure that the voices, concerns and demands of these additional representatives are properly heard and addressed.",
+    "Simply increasing the number of seats is not enough. We need legislative Houses that are active, productive and responsive to people's needs.",
+    "The implementation process should also move forward efficiently, without unnecessary delays.",
+    "My final thought is simple: we need stronger representation, meaningful participation and vibrant legislative Houses—not just an increase in numbers."
+  ],
+  "sourceNote": "This article reflects the author's personal opinion on the proposed women's reservation and delimitation changes in India."
+},
+
+
+
+
+  
+{
   slug: "The-asha",
   title: "The Hope Which is not a Abstract",
   category: "Society & Healthcare",
