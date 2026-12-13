@@ -4,6 +4,54 @@
 
 const articles = [
 
+
+  {
+  "slug": "new-cow-slaughter-bill-2026-my-thoughts",
+  "title": "The New Cow Slaughter Bill, 2026: My Thoughts",
+  "category": "Politics",
+  "date": "Opinion",
+  "image": "assets/cow-slaughter-bill-2026.png",
+  "alt": "A cow and calf representing animal protection, with Karnataka's legislative building, law enforcement and animal welfare in the background",
+  "excerpt": "The new Cow Slaughter Bill, 2026 proposes stricter penalties and provisions for animal welfare. But beyond strict laws, how effectively will they be implemented, and what does our treatment of animals say about our humanity?",
+  "paragraphs": [
+    "For the past ten days, I have been following the proceedings of the Winter Session of the Karnataka Legislature, being held at Suvarna Vidhana Soudha in Belagavi. As I listened to the discussions and followed the developments, one particular figure caught my attention: ₹33 crore reportedly spent on the ten-day proceedings.",
+    "That made me curious. I wanted to understand what happens during these sessions, what decisions are made, and what the government discusses on behalf of the people.",
+    "As I explored the proceedings further, I came across another interesting detail. Despite several disruptions, 21 bills were passed during the session. Among them, one bill particularly caught my attention: the Cow Slaughter Bill, 2026.",
+    "I decided to look into what this bill proposes, how it differs from the earlier law, and what it could mean in practice. Here is what I understood.",
+    "What Does the New Bill Propose?",
+    "The earlier 2020 legislation already addressed cow slaughter and related activities. However, the new proposal introduces stricter financial penalties and other provisions.",
+    "1. Increased Financial Penalties",
+    "Under the earlier law, the minimum fine for slaughtering a cow was ₹50,000 per animal. Violations related to transportation and trade also attracted a minimum fine of ₹50,000.",
+    "The new proposal substantially increases these penalties:",
+    "The minimum penalty for slaughter-related violations is proposed to increase to ₹2 lakh.",
+    "Penalties for violations relating to transportation and trade are proposed to increase to ₹1 lakh.",
+    "The proposal also includes imprisonment ranging from three to seven years, along with additional fines that may range from ₹5 lakh to ₹10 lakh in certain cases.",
+    "2. A Provision to Prevent Vigilantism",
+    "One provision that deserves attention is the restriction on who can enforce the law.",
+    "Inspections and enforcement are to be carried out by police officers of the rank of Sub-Inspector or above. Private individuals and groups are not permitted to take the law into their own hands in the name of enforcing these provisions.",
+    "I believe this is an important aspect because enforcing a law should remain the responsibility of authorised authorities, not private groups.",
+    "3. Animal Welfare and Exemptions",
+    "The proposal also addresses animal welfare. It provides for the establishment of gaushalas (cow shelters) and allows certified euthanasia for cattle suffering from terminal illnesses or contagious diseases.",
+    "These provisions indicate that the bill is not limited to penalties alone; it also addresses the care and welfare of cattle.",
+    "My Perspective: Beyond Strict Laws",
+    "After reading about these provisions, I appreciate the government's initiative to introduce stricter rules against cow slaughter and related violations.",
+    "However, one question continues to concern me: How effectively will these provisions be implemented on the ground?",
+    "Introducing strict laws is one thing; ensuring that they are followed fairly and effectively is another. The real impact of this legislation will depend on its implementation, the accountability of the authorities, and the actual protection provided to animals.",
+    "Beyond the legal provisions, there is also a thought that I would like to share.",
+    "Every creature on this planet deserves the right to live, to be protected and to be treated with kindness. Our culture has always encouraged us to cherish the things around us and recognise the value of the life we share this world with. There is a certain joy in caring for and protecting what we cherish.",
+    "It is painful to see animals being slaughtered merely to satisfy human desires. I believe we all need to pause and reflect on how we treat other living creatures. Compassion should not be limited to the people around us; it should extend to the animals with whom we share this planet.",
+    "I remember a beautiful thought from my school days, though I may not recall its exact wording:",
+    "A nation's character can be judged by the way it treats its animals.",
+    "That thought has stayed with me, and I believe it holds great meaning even today.",
+    "My Final Thoughts",
+    "I appreciate the intention behind introducing stricter laws, but I hope the focus goes beyond imposing penalties. Animal protection must be reflected in our everyday actions, our sense of responsibility and the way these laws are implemented.",
+    "A law can establish rules and punish violations, but genuine kindness comes from within us.",
+    "Protecting animals should not be just a legal responsibility; it should be a reflection of our humanity."
+  ],
+  "sourceNote": "This article reflects the author's personal opinion. The reported session expenditure and the proposed legal provisions should be verified against official Assembly records and the final Bill text."
+},
+
+
 {
   "slug": "womens-reservation-and-delimitation",
   "title": "Women's Reservation and Delimitation: My Thoughts",
